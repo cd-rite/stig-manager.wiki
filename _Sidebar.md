@@ -2,6 +2,7 @@
   * [Terminology](https://github.com/cd-rite/stig-manager/wiki/Terminology)
   * [User Guide](https://github.com/cd-rite/stig-manager/wiki/User-Guide)
     * [Introduction](https://github.com/cd-rite/stig-manager/wiki/User-Guide#Introduction)
-    * [Nav Tree](https://github.com/cd-rite/stig-manager/wiki/User-Guide%3A-Nav-Tree)
+    * [layout](https://github.com/cd-rite/stig-manager/wiki/User-Guide#layout)
+    * [Nav Tree page](https://github.com/cd-rite/stig-manager/wiki/User-Guide%3A-NavTree)
   * [Use Cases](https://github.com/cd-rite/stig-manager/wiki/Use-Case)
   * [Roadmap](https://github.com/cd-rite/stig-manager/wiki/Roadmap)
